@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Case Summary</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+<style>
+  .suspect-pick {
+    display:flex; align-items:center; gap:12px;
+    padding: 12px; border: 1px solid var(--hairline); border-radius: var(--radius-md);
+    margin-bottom: 10px;
+  }
+  .suspect-pick.chosen { border-color: var(--redstring); background: rgba(176,64,47,0.08); }
+  .radio {
+    width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--hairline);
+    flex: 0 0 auto; position: relative;
+  }
+  .radio.on { border-color: var(--redstring); }
+  .radio.on::after {
+    content:""; position:absolute; inset:3px; border-radius:50%; background: var(--redstring);
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen">
+      <div class="topnav">
+        <a href="06-active-case.html" class="topnav__back">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8E2D0" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <div>
+          <div class="topnav__title">Case Resolution</div>
+          <div class="topnav__sub">Make your accusation</div>
+        </div>
+      </div>
+      <div class="content">
+
+        <div class="section">
+          <div class="section__title" style="margin-bottom:10px;">Who did it?</div>
+          <div class="suspect-pick chosen">
+            <div class="radio on"></div>
+            <div class="grow">
+              <div style="font-weight:600;font-size:13.5px;">Gerald Finch</div>
+              <div class="text-muted" style="font-size:11.5px;">Estate Manager</div>
+            </div>
+          </div>
+          <div class="suspect-pick">
+            <div class="radio"></div>
+            <div class="grow">
+              <div style="font-weight:600;font-size:13.5px;">Eleanor Hollowbrook</div>
+              <div class="text-muted" style="font-size:11.5px;">Victim's Wife</div>
+            </div>
+          </div>
+          <div class="suspect-pick">
+            <div class="radio"></div>
+            <div class="grow">
+              <div style="font-weight:600;font-size:13.5px;">Thomas Wren</div>
+              <div class="text-muted" style="font-size:11.5px;">Business Partner</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section__title" style="margin-bottom:10px;">Your Reasoning</div>
+          <div class="field">
+            <textarea rows="4" placeholder="Explain the motive and the evidence that proves it…">The torn letter and the ledger discrepancies show Gerald was being blackmailed over embezzled funds. Margaret heard his voice in the library at the time of death — after his alibi runs out.</textarea>
+          </div>
+        </div>
+
+        <div class="card" style="background:var(--ink-raised);">
+          <div class="eyebrow">Evidence Attached</div>
+          <div class="flex gap-8 mt-8" style="flex-wrap:wrap;">
+            <span class="badge badge--brass">Torn Letter Fragment</span>
+            <span class="badge badge--brass">Household Ledger</span>
+            <span class="badge badge--brass">Margaret's Statement</span>
+          </div>
+        </div>
+
+        <button class="btn btn--danger mt-16">Submit Final Accusation</button>
+
+        <div class="card mt-24">
+          <div class="eyebrow">Preview: Final Report</div>
+          <div class="flex between mt-8">
+            <span style="font-family:var(--font-display);font-size:16px;">Case Closed</span>
+            <span class="badge badge--sage">Correct</span>
+          </div>
+          <p style="font-size:12.5px;margin-top:8px;">Your accusation matched the true culprit. Evidence quality: strong. Logical consistency: high.</p>
+          <div class="flex gap-12 mt-16">
+            <div class="grow text-center">
+              <div class="mono" style="font-size:18px;color:var(--brass);">92</div>
+              <div class="text-muted" style="font-size:10.5px;">Score</div>
+            </div>
+            <div class="grow text-center">
+              <div class="mono" style="font-size:18px;color:var(--sage-bright);">9/10</div>
+              <div class="text-muted" style="font-size:10.5px;">Evidence Used</div>
+            </div>
+            <div class="grow text-center">
+              <div class="mono" style="font-size:18px;color:var(--paper);">3 Days</div>
+              <div class="text-muted" style="font-size:10.5px;">Time Taken</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

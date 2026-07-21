@@ -1,0 +1,42 @@
+{
+  "name": "detective-master",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "api",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w api",
+    "dev:mobile": "npm run start -w mobile",
+    "build:api": "npm run build -w api",
+    "build:shared": "npm run build -w shared",
+    "lint": "npm run lint -w api && npm run lint -w mobile",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^15.4.3",
+    "metro": "^0.83.7",
+    "metro-runtime": "^0.83.7",
+    "prettier": "^3.5.3"
+  },
+  "overrides": {
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "@types/react": "~19.1.10"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,json,md}": [
+      "prettier --write"
+    ],
+    "api/src/**/*.ts": [
+      "eslint --fix"
+    ],
+    "mobile/src/**/*.{ts,tsx}": [
+      "eslint --fix"
+    ]
+  }
+}

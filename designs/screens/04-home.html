@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen">
+      <div class="case-tab">
+        <div class="case-tab__eyebrow">Detective Marlowe — Badge #4471</div>
+        <div class="case-tab__title">Good evening.<br>3 cases need your eye.</div>
+      </div>
+
+      <div class="content" style="padding-top:20px;">
+
+        <div class="section">
+          <div class="section__head">
+            <span class="section__title">Continue Investigation</span>
+          </div>
+          <div class="card">
+            <div class="flex between">
+              <span class="badge badge--red">● Active</span>
+              <span class="mono text-muted" style="font-size:11px;">Day 3</span>
+            </div>
+            <h3 style="margin-top:10px;font-size:17px;">The Hollowbrook Estate Murder</h3>
+            <p style="font-size:12.5px;margin-top:4px;">Victim found in the east wing library. 4 suspects, 2 witnesses. Motive unclear.</p>
+            <div class="mt-16">
+              <div class="flex between" style="margin-bottom:6px;">
+                <span class="mono text-muted" style="font-size:11px;">Evidence collected</span>
+                <span class="mono text-muted" style="font-size:11px;">6 / 10</span>
+              </div>
+              <div class="progress"><div class="progress__fill" style="width:60%;"></div></div>
+            </div>
+            <a href="06-active-case.html"><button class="btn btn--primary mt-16">Resume Case</button></a>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section__head">
+            <span class="section__title">Open Case Files</span>
+            <a href="05-create-case.html" class="section__action">+ New Case</a>
+          </div>
+          <div class="card">
+            <div class="row">
+              <div class="row__avatar">CE</div>
+              <div class="row__body">
+                <div class="row__title">Corporate Espionage: Verdant Labs</div>
+                <div class="row__sub">6 suspects · Not started</div>
+              </div>
+              <span class="badge">New</span>
+            </div>
+            <div class="row">
+              <div class="row__avatar">MP</div>
+              <div class="row__body">
+                <div class="row__title">The Missing Cartographer</div>
+                <div class="row__sub">3 witnesses · In progress</div>
+              </div>
+              <span class="badge badge--brass">Day 1</span>
+            </div>
+            <div class="row">
+              <div class="row__avatar" style="color:var(--sage);">CY</div>
+              <div class="row__body">
+                <div class="row__title">Breach at Meridian Bank</div>
+                <div class="row__sub">Cyber crime · Resolved</div>
+              </div>
+              <span class="badge badge--sage">Closed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section__head">
+            <span class="section__title">Detective Record</span>
+          </div>
+          <div class="flex gap-12">
+            <div class="card grow text-center">
+              <div class="mono" style="font-size:22px;color:var(--brass);">14</div>
+              <div class="text-muted" style="font-size:11px;margin-top:4px;">Cases Solved</div>
+            </div>
+            <div class="card grow text-center">
+              <div class="mono" style="font-size:22px;color:var(--sage-bright);">87%</div>
+              <div class="text-muted" style="font-size:11px;margin-top:4px;">Accuracy</div>
+            </div>
+            <div class="card grow text-center">
+              <div class="mono" style="font-size:22px;color:var(--paper);">A</div>
+              <div class="text-muted" style="font-size:11px;margin-top:4px;">Rank</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="tabbar">
+        <a href="04-home.html" class="tabbar__item active">
+          <span class="tabbar__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11.5L12 4l8 7.5"/><path d="M6 10v9h12v-9"/></svg></span>
+          Home
+        </a>
+        <a href="06-active-case.html" class="tabbar__item">
+          <span class="tabbar__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h6l2 2h10v10H3z"/></svg></span>
+          Cases
+        </a>
+        <a href="11-notebook.html" class="tabbar__item">
+          <span class="tabbar__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4h11v16H6a2 2 0 010-4h11"/></svg></span>
+          Notebook
+        </a>
+        <a href="13-profile.html" class="tabbar__item">
+          <span class="tabbar__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c1.5-4 4.5-6 7-6s5.5 2 7 6"/></svg></span>
+          Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Suspects</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+<style>
+  .suspect-card { display:flex; gap:14px; align-items:flex-start; }
+  .suspect-photo {
+    width: 56px; height: 56px; border-radius: 8px;
+    background: var(--ink-raised); border: 1px solid var(--hairline);
+    display:flex; align-items:center; justify-content:center;
+    font-family: var(--font-display); color: var(--brass); font-size: 18px;
+    flex: 0 0 auto;
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen">
+      <div class="topnav">
+        <a href="06-active-case.html" class="topnav__back">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8E2D0" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <div>
+          <div class="topnav__title">Suspects</div>
+          <div class="topnav__sub">4 persons of interest</div>
+        </div>
+      </div>
+      <div class="content">
+
+        <div class="card suspect-card">
+          <div class="suspect-photo">GF</div>
+          <div class="grow">
+            <div class="flex between">
+              <h3 style="font-size:15px;">Gerald Finch</h3>
+              <span class="badge badge--red">Nervous</span>
+            </div>
+            <div class="row__sub" style="margin-top:2px;">Estate Manager, 47</div>
+            <p style="font-size:12.5px;margin-top:8px;">Managed Hollowbrook's finances for 12 years. Claims he was in the wine cellar all evening. Grows defensive when the ledger is mentioned.</p>
+            <div class="flex gap-8 mt-16" style="flex-wrap:wrap;">
+              <span class="badge">Alibi: Unverified</span>
+              <span class="badge badge--brass">2 clues linked</span>
+            </div>
+            <a href="10-interrogation.html"><button class="btn btn--ghost mt-16">Interrogate</button></a>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="suspect-photo">EH</div>
+          <div class="grow">
+            <div class="flex between">
+              <h3 style="font-size:15px;">Eleanor Hollowbrook</h3>
+              <span class="badge badge--sage">Cooperative</span>
+            </div>
+            <div class="row__sub" style="margin-top:2px;">Victim's Wife, 52</div>
+            <p style="font-size:12.5px;margin-top:8px;">Discovered the body. States she was asleep upstairs. Openly shares details but avoids questions about the marriage.</p>
+            <div class="flex gap-8 mt-16" style="flex-wrap:wrap;">
+              <span class="badge">Alibi: Partial</span>
+              <span class="badge badge--brass">1 clue linked</span>
+            </div>
+            <a href="10-interrogation.html"><button class="btn btn--ghost mt-16">Interrogate</button></a>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="suspect-photo">TW</div>
+          <div class="grow">
+            <div class="flex between">
+              <h3 style="font-size:15px;">Thomas Wren</h3>
+              <span class="badge">Evasive</span>
+            </div>
+            <div class="row__sub" style="margin-top:2px;">Business Partner, 55</div>
+            <p style="font-size:12.5px;margin-top:8px;">Disputed a contract with the victim last month. Says he left before dinner — no one has confirmed this yet.</p>
+            <div class="flex gap-8 mt-16" style="flex-wrap:wrap;">
+              <span class="badge">Alibi: Unverified</span>
+              <span class="badge">0 clues linked</span>
+            </div>
+            <a href="10-interrogation.html"><button class="btn btn--ghost mt-16">Interrogate</button></a>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="suspect-photo">MC</div>
+          <div class="grow">
+            <div class="flex between">
+              <h3 style="font-size:15px;">Margaret Cole</h3>
+              <span class="badge badge--sage">Calm</span>
+            </div>
+            <div class="row__sub" style="margin-top:2px;">Housekeeper, 61</div>
+            <p style="font-size:12.5px;margin-top:8px;">Worked the household for 20 years. Confirms hearing raised voices from the library around 11 PM.</p>
+            <div class="flex gap-8 mt-16" style="flex-wrap:wrap;">
+              <span class="badge">Alibi: Verified</span>
+              <span class="badge badge--brass">3 clues linked</span>
+            </div>
+            <a href="10-interrogation.html"><button class="btn btn--ghost mt-16">Interrogate</button></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

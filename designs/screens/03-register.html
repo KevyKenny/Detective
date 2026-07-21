@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Register</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen">
+      <div class="topnav">
+        <a href="02-login.html" class="topnav__back">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8E2D0" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <div>
+          <div class="topnav__title">Open a File</div>
+          <div class="topnav__sub">New Detective Registration</div>
+        </div>
+      </div>
+      <div class="content">
+        <div class="field">
+          <label>Detective Name</label>
+          <input type="text" placeholder="e.g. Miriam Okoro">
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" value="miriam@precinct" style="border-color:var(--redstring);">
+          <div class="field-error">✕ That doesn't look like a full email address.</div>
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" placeholder="At least 8 characters">
+        </div>
+        <div class="field">
+          <label>Confirm Password</label>
+          <input type="password" placeholder="Re-enter password">
+        </div>
+
+        <div class="card" style="background:var(--ink-raised);">
+          <div class="flex gap-12" style="align-items:flex-start;">
+            <span class="pin pin--brass" style="margin-top:4px;"></span>
+            <p style="font-size:12.5px;margin:0;">By registering you agree to investigate responsibly. All cases are fictional and generated for gameplay.</p>
+          </div>
+        </div>
+
+        <button class="btn btn--primary mt-16">Create Account</button>
+
+        <div class="text-center mt-16">
+          <span class="text-muted" style="font-size:13px;">Already have a badge? </span>
+          <a href="02-login.html" class="mono" style="font-size:13px;color:var(--brass);text-decoration:none;">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

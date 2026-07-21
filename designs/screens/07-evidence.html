@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Evidence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+<style>
+  .filter-row { display:flex; gap:8px; overflow-x:auto; padding-bottom:4px; }
+  .filter-chip {
+    font-family: var(--font-mono); font-size: 11px; white-space:nowrap;
+    padding: 7px 12px; border-radius: 20px; border: 1px solid var(--hairline); color: var(--muted);
+  }
+  .filter-chip.selected { border-color: var(--brass); color: var(--brass-bright); }
+  .ev-thumb {
+    width: 46px; height: 46px; border-radius: 8px;
+    background: var(--ink-raised); border: 1px solid var(--hairline);
+    display:flex; align-items:center; justify-content:center; color: var(--brass);
+    flex: 0 0 auto;
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen">
+      <div class="topnav">
+        <a href="06-active-case.html" class="topnav__back">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8E2D0" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <div>
+          <div class="topnav__title">Evidence Locker</div>
+          <div class="topnav__sub">6 of 10 items found</div>
+        </div>
+      </div>
+      <div class="content">
+
+        <div class="filter-row mt-8" style="margin-bottom:16px;">
+          <span class="filter-chip selected">All</span>
+          <span class="filter-chip">Physical</span>
+          <span class="filter-chip">Digital</span>
+          <span class="filter-chip">Testimonial</span>
+          <span class="filter-chip">Document</span>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <div class="ev-thumb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/></svg></div>
+            <div class="row__body">
+              <div class="row__title">Torn Letter Fragment</div>
+              <div class="row__sub">Found in the study desk drawer</div>
+            </div>
+            <span class="badge badge--brass">Physical</span>
+          </div>
+          <div class="row">
+            <div class="ev-thumb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+            <div class="row__body">
+              <div class="row__title">Household Ledger</div>
+              <div class="row__sub">Shows irregular payments to G. Finch</div>
+            </div>
+            <span class="badge">Document</span>
+          </div>
+          <div class="row">
+            <div class="ev-thumb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 18h6"/></svg></div>
+            <div class="row__body">
+              <div class="row__title">Victim's Phone</div>
+              <div class="row__sub">Locked — last call at 10:52 PM</div>
+            </div>
+            <span class="badge badge--sage">Digital</span>
+          </div>
+          <div class="row">
+            <div class="ev-thumb" style="color:var(--muted-dim);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
+            <div class="row__body">
+              <div class="row__title">Undiscovered Item</div>
+              <div class="row__sub">Search the east wing for more clues</div>
+            </div>
+            <span class="badge">Locked</span>
+          </div>
+        </div>
+
+        <div class="section mt-24">
+          <div class="section__title" style="margin-bottom:10px;">Selected: Torn Letter Fragment</div>
+          <div class="card">
+            <div class="flex between">
+              <span class="badge badge--brass">Physical</span>
+              <span class="mono text-muted" style="font-size:11px;">Found Day 2</span>
+            </div>
+            <h3 style="margin-top:10px;font-size:15px;">Torn Letter Fragment</h3>
+            <p style="font-size:13px;margin-top:6px;">Half a page, ink smudged. Reads: "...if you tell them what I found in the ledger, I'll make sure everyone knows about—" The rest is torn away.</p>
+            <div class="mt-16">
+              <div class="eyebrow" style="margin-bottom:8px;">Linked to</div>
+              <div class="flex gap-8" style="flex-wrap:wrap;">
+                <span class="badge badge--red">Gerald Finch</span>
+                <span class="badge">Household Ledger</span>
+              </div>
+            </div>
+            <button class="btn btn--ghost mt-16">Add Note to Notebook</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Splash</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+<style>
+  .splash-screen {
+    background:
+      radial-gradient(circle at 50% 30%, #1b2028 0%, #0F1216 65%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+    position: relative;
+  }
+  .badge-ring {
+    width: 108px; height: 108px;
+    border-radius: 50%;
+    border: 2px solid var(--brass-dim);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 26px;
+    position: relative;
+  }
+  .badge-ring::before {
+    content: "";
+    position: absolute;
+    inset: -10px;
+    border-radius: 50%;
+    border: 1px dashed var(--hairline);
+  }
+  .brand-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .brand-title {
+    font-family: var(--font-display);
+    font-size: 32px;
+    color: var(--paper);
+    letter-spacing: 0.02em;
+  }
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--brass);
+    margin-top: 10px;
+    letter-spacing: 0.06em;
+  }
+  .case-number {
+    position: absolute;
+    bottom: 90px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--muted-dim);
+    letter-spacing: 0.08em;
+  }
+  .loading-row {
+    position: absolute;
+    bottom: 56px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen splash-screen">
+      <div class="badge-ring">
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#C7A445" stroke-width="1.4">
+          <circle cx="11" cy="11" r="6.5"/>
+          <line x1="15.5" y1="15.5" x2="20.5" y2="20.5"/>
+        </svg>
+      </div>
+      <div class="brand-eyebrow">Case File No. 0001</div>
+      <div class="brand-title">DETECTIVE<br>MASTER</div>
+      <div class="brand-sub">EVERY CASE IS A NEW MYSTERY</div>
+      <div class="case-number">GENERATED · INVESTIGATED · SOLVED</div>
+      <div class="loading-row">
+        <div class="spinner" style="width:16px;height:16px;border-width:2px;"></div>
+        <span class="mono" style="font-size:11px;color:var(--muted);">Opening the case file…</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+export const GAME_CONFIG = {
+  MIN_SUSPECTS: 3,
+  MAX_SUSPECTS: 5,
+  MIN_WITNESSES: 2,
+  MAX_WITNESSES: 4,
+  MIN_EVIDENCE: 5,
+  MAX_EVIDENCE: 8,
+  MAX_INTERROGATION_MESSAGE_LENGTH: 1000,
+  MAX_CONVERSATION_HISTORY: 20,
+  BCRYPT_ROUNDS: 12,
+  SCORE_WEIGHTS: {
+    evidence: 0.4,
+    logic: 0.3,
+    culprit: 0.3,
+  },
+} as const;

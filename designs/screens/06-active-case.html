@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Detective Master — Active Case</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/styles.css">
+<style>
+  .tile-grid { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tile {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .tile__icon {
+    width: 34px; height: 34px;
+    border-radius: 8px;
+    background: var(--ink-raised);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--brass);
+  }
+  .tile__title { font-family: var(--font-display); font-size: 14.5px; color: var(--paper); }
+  .tile__meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="device">
+    <div class="status-bar"><span>9:41</span><span>●●●●</span></div>
+    <div class="screen">
+      <div class="case-tab">
+        <span class="stamp">Active</span>
+        <div class="case-tab__eyebrow">Case File #0417 — Day 3</div>
+        <div class="case-tab__title">The Hollowbrook<br>Estate Murder</div>
+      </div>
+
+      <div class="content" style="padding-top:20px;">
+
+        <div class="card">
+          <div class="eyebrow">Victim</div>
+          <h3 style="font-size:15px;margin-top:6px;">Edmund Hollowbrook, 58</h3>
+          <p style="font-size:12.5px;margin-top:4px;">Found deceased in the east wing library at approximately 11:40 PM. Cause of death under investigation.</p>
+          <div class="mt-16">
+            <div class="flex between" style="margin-bottom:6px;">
+              <span class="mono text-muted" style="font-size:11px;">Case Progress</span>
+              <span class="mono text-muted" style="font-size:11px;">60%</span>
+            </div>
+            <div class="progress"><div class="progress__fill" style="width:60%;"></div></div>
+          </div>
+        </div>
+
+        <div class="section mt-24">
+          <div class="section__title" style="margin-bottom:12px;">Investigation Board</div>
+          <div class="tile-grid">
+            <a href="08-suspects.html" class="tile">
+              <span class="tile__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c1.5-4 4.5-6 7-6s5.5 2 7 6"/></svg></span>
+              <div>
+                <div class="tile__title">Suspects</div>
+                <div class="tile__meta">4 persons of interest</div>
+              </div>
+            </a>
+            <a href="09-witnesses.html" class="tile">
+              <span class="tile__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.4"/></svg></span>
+              <div>
+                <div class="tile__title">Witnesses</div>
+                <div class="tile__meta">2 statements</div>
+              </div>
+            </a>
+            <a href="07-evidence.html" class="tile">
+              <span class="tile__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/></svg></span>
+              <div>
+                <div class="tile__title">Evidence</div>
+                <div class="tile__meta">6 of 10 found</div>
+              </div>
+            </a>
+            <a href="10-interrogation.html" class="tile">
+              <span class="tile__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/></svg></span>
+              <div>
+                <div class="tile__title">Interrogate</div>
+                <div class="tile__meta">Talk to a suspect</div>
+              </div>
+            </a>
+            <a href="11-notebook.html" class="tile">
+              <span class="tile__icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4h11v16H6a2 2 0 010-4h11"/></svg></span>
+              <div>
+                <div class="tile__title">Notebook</div>
+                <div class="tile__meta">3 contradictions</div>
+              </div>
+            </a>
+            <a href="12-case-summary.html" class="tile" style="border-color:var(--redstring);">
+              <span class="tile__icon" style="color:var(--redstring-bright);"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 4.5v9L12 21l-9-4.5v-9z"/><path d="M12 8v5M12 16.5h.01"/></svg></span>
+              <div>
+                <div class="tile__title">Accuse</div>
+                <div class="tile__meta">Close the case</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="section mt-24">
+          <div class="section__title" style="margin-bottom:10px;">Recent Activity</div>
+          <div class="card">
+            <div class="row">
+              <span class="pin pin--red"></span>
+              <div class="row__body">
+                <div class="row__title" style="font-size:13px;">Contradiction found</div>
+                <div class="row__sub">Gerald's alibi conflicts with the housekeeper's statement</div>
+              </div>
+              <div class="row__meta">2m ago</div>
+            </div>
+            <div class="row">
+              <span class="pin"></span>
+              <div class="row__body">
+                <div class="row__title" style="font-size:13px;">New evidence logged</div>
+                <div class="row__sub">Torn letter fragment — study desk drawer</div>
+              </div>
+              <div class="row__meta">18m ago</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
